@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Archived.** This repository is no longer maintained by BW Design Group and has no direct replacement.
+
 # Traefik Proxy
 
 ___
